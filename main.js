@@ -76,12 +76,11 @@ const inputEl = document.getElementById('input');
 
   function loadSample() {
     inputEl.value = JSON.stringify({
-      name: "Emmanuel",
-      age: 15,
-      city: "Port Harcourt",
-      games: ["Minecraft", "Roblox"],
-      isOnline: true,
-      score: 1250
+      name: "John Doe",
+      city: "Russia",
+      hobby: ["coding", "gaming"],
+      gamer: true,
+      marriedTo: "Jane Doe"
     }, null, 2);
     formatJSON();
   }
